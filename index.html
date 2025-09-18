@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+
+header {
+    width: 90%;
+    height: 150px;
+    position: absolute;
+    background-color: #E37D10;
+    border: 2px #E37D10;
+    padding: 4px;
+    margin: 1px;
+    z-index: 99;
+
+}
+nav{
+    width: 90%;
+    height: 75px;
+    position: relative;
+    top: 175px;
+    left: auto;
+    background-color: #3486A3;
+
+}
+article{
+    width: 600px;
+    height: 400px;
+    position: relative;
+    top: 200px;
+    left: auto;
+    background-color: #10ABE3;
+}
+aside{
+    width: 600px;
+    height: 400px;
+    position: absolute;
+    top: 285px;
+    left: 690px;
+    background-color: #10ABE3;
+}
+footer{
+    width: 90%;
+    height: 75px;
+    position: absolute;
+    bottom: 50px;
+    left: 0px;
+    background-color: #8E6539;
+}
+</style>    
+</head>
+<body>
+
+    <div class="wrapper"
+header>The header was said to be static, but I gave it an absolute positioning to give it a definitive space on the document.</header>
+
+<nav>The nav bar is positioned underneath the header, relative to its absolute positioning.</nav>
+
+<article>The article here is positioned relative to accomodate the aside right next to it.</article>
+
+<aside>The aside is positioned beside the the article in an absolute manner to give it a definitve place on the document.</aside>
+
+<footer>The footer is placed in an absolute manner at the bottom of the screen.</footer>
+
+
+
+</body>
+    </div>
+</html>
